@@ -10,9 +10,9 @@ series: Passionszeit 2022
 summary: "Es gibt gute Nachrichten. Nicht nur gute, aber eine, die alles ändert. Damit gehen wir hinein in unsere Welt, auch in die schlechten Nachrichten unserer Zeit. Das ist unsere Botschaft, unsere Verantwortung. Wie erweisen wir uns heute als Diener Gottes?"
 source: pfarrplaner
 source_id: "254@www.pfarrplaner.de"
-cover: cover.jpg
+cover: tag-des-heils.jpg
 cover_alt: "Titelbild zur Predigt \"Tag des Heils\"."
-audio: audio.mp3
+audio: tag-des-heils.mp3
 audio_duration: "17:59"
 legacy_id: 254
 events:
